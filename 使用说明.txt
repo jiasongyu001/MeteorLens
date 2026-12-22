@@ -7,12 +7,10 @@ https://github.com/jiasongyu001/MeteorLens/blob/main/docs/guide.md
 第一次使用，先选对文件
 ────────────────────────────
 Windows 64 位电脑，推荐双击 MeteorLens-2.0.0-Lite-x64.exe（26.09 MB）。
-这是免安装精简版。只需这一个 EXE，照片和视频功能都在里面。
+这是免安装合并版。只需这一个 EXE，照片和视频功能都在里面。
 首次运行会自动把内置视频组件写入本机用户目录，不用另装 FFmpeg。
 
-MeteorLens-2.0.0-x64.exe（111.36 MB）是 Windows 完整版，也可直接运行。
-两版使用相同的侦测算法。遇到精简版读不了的视频或导出失败，可换完整版。
-切换版本前先导出视频结果，再关闭当前程序。日常使用只需保留一个 Windows 版本。
+文件名中的 Lite 表示 Windows 合并版，包含照片和视频两种模式。
 
 MeteorLens-2.0.0-macOS.zip（3.09 MB）供 Mac 用户使用，操作见文末。
 
