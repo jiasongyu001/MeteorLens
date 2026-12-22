@@ -1,6 +1,9 @@
 ﻿星迹 MeteorLens 2.0.0
 照片与视频流星筛选工具  |  功能说明与使用方法
 
+完整图文教程、兼容表、实测速度和问题排查
+https://github.com/jiasongyu001/MeteorLens/blob/main/docs/guide.md
+
 第一次使用，先选对文件
 ────────────────────────────
 Windows 64 位电脑，推荐双击 MeteorLens-2.0.0-Lite-x64.exe（26.09 MB）。
@@ -12,6 +15,9 @@ MeteorLens-2.0.0-x64.exe（111.36 MB）是 Windows 完整版，也可直接运�
 切换版本前先导出视频结果，再关闭当前程序。日常使用只需保留一个 Windows 版本。
 
 MeteorLens-2.0.0-macOS.zip（3.09 MB）供 Mac 用户使用，操作见文末。
+
+只筛照片可选 MeteorLensPhoto，视频可选 MeteorLensVideo。独立版直接进入对应界面。
+Windows 选 .exe，Mac 选 macOS.zip。网页中的 Source code 仅供开发者使用。
 
 最快上手  |  Windows
 ────────────────────────────
@@ -50,6 +56,7 @@ MeteorLens-2.0.0-macOS.zip（3.09 MB）供 Mac 用户使用，操作见文末。
 三、视频模式  |  导出流星片段
 ────────────────────────────
 支持常见 MP4、MOV、MTS、M2TS 等本地视频。能否读取取决于实际编码和音轨。
+暗弱目标较多时可选“灵敏检测”，切换后需要重新扫描，先导出已有结果。
 按视频文件名、事件时间顺序复检。“优先复检”和“待辨别”用于筛选，不改变顺序。
 可在左侧选择“疑似干扰”，查看程序自动排除的轨迹，发现误判可重新确认。
 
